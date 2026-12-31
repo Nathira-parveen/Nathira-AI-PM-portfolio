@@ -28,6 +28,7 @@ Working code, pure Python standard library, no API keys: [agents/](agents/README
 - **Bounded-autonomy agent** — autonomy per action type, idempotent tools, human approval queues, audit log
 - **RAG eval harness** — recall@k/precision@k, permissions and freshness in the data layer, leak count must be zero
 - **Invoice review pipeline** — extraction, validation, matching, confidence-based human-in-the-loop, prompt-injection defence
+- **Multi-agent workflow** — orchestrator routing to research/data/compliance/cost specialists in parallel, critic pass with veto, audit trail
 
 ## Writing & thought leadership
 
