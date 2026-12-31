@@ -21,6 +21,14 @@ I build enterprise AI products that regulated industries can actually trust.
 | [ML risk monitoring](case-studies/05-ml-risk-monitoring.md) | Branch banking risk spotted too late, models hard to explain to regulators | ML anomaly detection with SHAP explainability, SR 11-7 governance | 35% operational-risk and 20% credit-risk reduction |
 | [Builder projects](case-studies/06-builder-projects.md) | PMs specify; fewer ship | Talk-to-Your-Data app, BMAD Wealth Advisor, multi-agent orchestrator, Claude Code SDLC workflow | Working prototypes, built solo |
 
+## Runnable agents & AI systems
+
+Working code, pure Python standard library, no API keys: [agents/](agents/README.md)
+
+- **Bounded-autonomy agent** — autonomy per action type, idempotent tools, human approval queues, audit log
+- **RAG eval harness** — recall@k/precision@k, permissions and freshness in the data layer, leak count must be zero
+- **Invoice review pipeline** — extraction, validation, matching, confidence-based human-in-the-loop, prompt-injection defence
+
 ## Writing & thought leadership
 
 I write in public about production-grade enterprise AI. Flagship: [Where should I start with AI?](https://www.linkedin.com/feed/update/urn:li:activity:7529441308026007552/) (17,353 impressions) and my agent-governance rules. Full index grouped by theme: [writing.md](writing.md).
